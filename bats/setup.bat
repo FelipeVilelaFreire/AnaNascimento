@@ -21,10 +21,10 @@ if not exist "%LANDING_PATH%\package.json" (
   exit /b 1
 )
 
-if not exist "%PROJECT_PATH%\..\ServiceOS\frontend\foundation\ui-web\package.json" (
+if not exist "%PROJECT_PATH%\..\..\Projetos\ServiceOS\ServiceOS\frontend\foundation\ui-web\package.json" (
   echo.
   echo [aviso] ServiceOS Foundation nao encontrada no caminho esperado:
-  echo "%PROJECT_PATH%\..\ServiceOS\frontend\foundation\ui-web"
+  echo "%PROJECT_PATH%\..\..\Projetos\ServiceOS\ServiceOS\frontend\foundation\ui-web"
   echo.
   echo A dependencia local @serviceos/ui-web pode falhar ate o ServiceOS estar no mesmo nivel.
 )

@@ -46,5 +46,5 @@ Roda `npm run build` na landing.
 ## Observacao
 
 A V1 importa a Foundation do ServiceOS por dependencia local `file:`. Por isso,
-mantenha `ServiceOS/` no mesmo nivel de `AnaNascimentoPage/` dentro da pasta de
+mantenha `ServiceOS/` no mesmo nivel de `AnaNascimento/` dentro da pasta de
 programacao enquanto estivermos em localhost.
